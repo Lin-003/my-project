@@ -1,0 +1,5 @@
+Some weights of BertForTokenClassification were not initialized from the model checkpoint and are newly initialized: classifier.bias, classifier.weight. The token-classification head was fine-tuned.
+EPOCH=1 LOSS=0.3163 P=0.8608 R=0.8658 F1=0.8633 TRAIN_S=38.75 EVAL_S=1.12
+EPOCH=2 LOSS=0.0748 P=0.8505 R=0.9270 F1=0.8871 TRAIN_S=38.44 EVAL_S=1.09
+EPOCH=3 LOSS=0.0448 P=0.8868 R=0.9162 F1=0.9012 TRAIN_S=38.48 EVAL_S=1.08
+SUMMARY=%LOCALAPPDATA%/bencao-experiments/runs/BERT_BASE_CHINESE_NER_20261014_001/run_summary.json

@@ -1,0 +1,1028 @@
+{
+  "generated_at": "2026-10-02",
+  "total": 78,
+  "rows": [
+    {
+      "herb": "丹黍米",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：保留原有人工裁定",
+      "candidate_values": [
+        "甘",
+        "辛，热，有小毒"
+      ],
+      "final_value": "甘，热",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "伏鸡子根",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "苦，寒，无毒",
+        "辛，温，有小毒"
+      ],
+      "final_value": "苦，寒，无毒；辛，温，有小毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "光明盐",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "咸"
+      ],
+      "final_value": "甘，平，无毒；咸",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "占斯",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "苦，温，无毒",
+        "辛，平，无毒"
+      ],
+      "final_value": "苦，温，无毒；辛，平，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "土菌",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "甘，寒，有毒",
+        "苦，无毒"
+      ],
+      "final_value": "甘，平，无毒；甘，寒，有毒；苦，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "山韭",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，温，无毒",
+        "咸，寒，涩，无毒"
+      ],
+      "final_value": "辛，温，无毒；咸，寒，涩，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "徐长卿",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，温，无毒",
+        "咸，平，有毒"
+      ],
+      "final_value": "辛，温，无毒；咸，平，有毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "扁青",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "寒，无毒"
+      ],
+      "final_value": "甘，平，无毒；寒，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "柚",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，平，无毒",
+        "酸，寒，无毒"
+      ],
+      "final_value": "辛，平，无毒；酸，寒，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "河边木",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "甘，寒，无毒",
+        "辛，平，无毒"
+      ],
+      "final_value": "甘，平，无毒；甘，寒，无毒；辛，平，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "牡丹",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，寒，无毒",
+        "苦，平，无毒"
+      ],
+      "final_value": "辛，寒，无毒；苦，平，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "白药子",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "苦，寒，无毒",
+        "辛，温，无毒"
+      ],
+      "final_value": "苦，寒，无毒；辛，温，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "石龙芮",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，寒，无毒",
+        "苦，平，无毒"
+      ],
+      "final_value": "甘，寒，无毒；苦，平，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "砂",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "苦，寒，无毒",
+        "辛，温，有毒"
+      ],
+      "final_value": "苦，寒，无毒；辛，温，有毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "续断",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "苦，",
+        "辛，无毒"
+      ],
+      "final_value": "苦，；辛，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "茜草",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "咸，平，无毒",
+        "苦，寒，无毒"
+      ],
+      "final_value": "咸，平，无毒；苦，寒，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "莳萝",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，温，无毒",
+        "苦，温，无毒",
+        "辛，温，无毒",
+        "辛，平，无毒"
+      ],
+      "final_value": "甘，温，无毒；苦，温，无毒；辛，温，无毒；辛，平，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "菟丝子",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "辛"
+      ],
+      "final_value": "甘，平，无毒；辛",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "蓖麻",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，平，有小毒",
+        "苦，寒，有毒"
+      ],
+      "final_value": "辛，平，有小毒；苦，寒，有毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "藜芦",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：保留原有人工裁定",
+      "candidate_values": [
+        "辛，寒，有毒",
+        "苦，平，无毒"
+      ],
+      "final_value": "辛，寒，有毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "蚕",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "咸",
+        "辛，平，无毒"
+      ],
+      "final_value": "咸；辛，平，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "蛇含",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，寒，无毒",
+        "苦"
+      ],
+      "final_value": "辛，寒，无毒；苦",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "蛇床",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，无毒",
+        "苦，平，无毒"
+      ],
+      "final_value": "甘，无毒；苦，平，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "蠡实",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "辛，温，无毒"
+      ],
+      "final_value": "甘，平，无毒；辛，温，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "豕",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，平，有小毒",
+        "寒，无毒"
+      ],
+      "final_value": "辛，平，有小毒；寒，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "赤箭",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "辛，温，无毒"
+      ],
+      "final_value": "甘，平，无毒；辛，温，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "通草",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，寒，无毒",
+        "辛，平，无毒"
+      ],
+      "final_value": "甘，寒，无毒；辛，平，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "酸模",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "酸，平，无毒",
+        "咸，温，无毒",
+        "酸，寒，无毒"
+      ],
+      "final_value": "酸，平，无毒；咸，温，无毒；酸，寒，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "醍醐菜",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "甘，温，无毒",
+        "辛，温，无毒"
+      ],
+      "final_value": "甘，平，无毒；甘，温，无毒；辛，温，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "铅丹",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "咸",
+        "辛，"
+      ],
+      "final_value": "咸；辛，",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "青鱼",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "苦，寒，无毒"
+      ],
+      "final_value": "甘，平，无毒；苦，寒，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "风延母",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，寒，无毒",
+        "苦，平，有小毒"
+      ],
+      "final_value": "甘，寒，无毒；苦，平，有小毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "食盐",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "咸，寒，无毒",
+        "辛，寒，无毒",
+        "咸，温，无毒"
+      ],
+      "final_value": "咸，寒，无毒；辛，寒，无毒；咸，温，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "马兰",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，温，无毒",
+        "辛，平，无毒"
+      ],
+      "final_value": "甘，温，无毒；辛，平，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "鲍鱼",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "辛，臭，温，无毒"
+      ],
+      "final_value": "甘，平，无毒；辛，臭，温，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "鲤鱼",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "咸，平，无毒",
+        "甘，温，无毒"
+      ],
+      "final_value": "咸，平，无毒；甘，温，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "鲩鱼",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，温，无毒",
+        "苦，寒，无毒"
+      ],
+      "final_value": "甘，温，无毒；苦，寒，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "鸽",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "咸，平，无毒",
+        "辛，温，微毒"
+      ],
+      "final_value": "咸，平，无毒；辛，温，微毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "龙脑香",
+      "attribute": "PROPERTY",
+      "category": "real_conflict",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "辛，温，无毒"
+      ],
+      "final_value": "甘，平，无毒；辛，温，无毒",
+      "reason": "real_conflict"
+    },
+    {
+      "herb": "堇",
+      "attribute": "PROPERTY",
+      "category": "needs_human_review",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，寒，无毒",
+        "堇，有"
+      ],
+      "final_value": "甘，寒，无毒；堇，有",
+      "reason": "needs_human_review"
+    },
+    {
+      "herb": "无患子",
+      "attribute": "PROPERTY",
+      "category": "needs_human_review",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "微",
+        "苦，平，有小毒"
+      ],
+      "final_value": "微；苦，平，有小毒",
+      "reason": "needs_human_review"
+    },
+    {
+      "herb": "榆仁酱",
+      "attribute": "PROPERTY",
+      "category": "needs_human_review",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛",
+        "美，温，无毒"
+      ],
+      "final_value": "辛；美，温，无毒",
+      "reason": "needs_human_review"
+    },
+    {
+      "herb": "石香",
+      "attribute": "PROPERTY",
+      "category": "needs_human_review",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛",
+        "香，温，无毒"
+      ],
+      "final_value": "辛；香，温，无毒",
+      "reason": "needs_human_review"
+    },
+    {
+      "herb": "蜻蛉",
+      "attribute": "PROPERTY",
+      "category": "needs_human_review",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "寒，无毒",
+        "微"
+      ],
+      "final_value": "寒，无毒；微",
+      "reason": "needs_human_review"
+    },
+    {
+      "herb": "铁线草",
+      "attribute": "PROPERTY",
+      "category": "needs_human_review",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "苦，平，无毒",
+        "微"
+      ],
+      "final_value": "苦，平，无毒；微",
+      "reason": "needs_human_review"
+    },
+    {
+      "herb": "马",
+      "attribute": "PROPERTY",
+      "category": "needs_human_review",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "温，无毒",
+        "微"
+      ],
+      "final_value": "温，无毒；微",
+      "reason": "needs_human_review"
+    },
+    {
+      "herb": "含水藤",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "甘，温，无毒"
+      ],
+      "final_value": "甘，平，无毒；甘，温，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "地锦",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "辛，平，无毒",
+        "苦，平，无毒"
+      ],
+      "final_value": "甘，平，无毒；辛，平，无毒；苦，平，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "密陀僧",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "辛，平，有小毒"
+      ],
+      "final_value": "甘，平，无毒；辛，平，有小毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "当归",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，温，无毒",
+        "辛，温，无毒"
+      ],
+      "final_value": "甘，温，无毒；辛，温，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "忍冬",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "甘，温，无毒"
+      ],
+      "final_value": "甘，平，无毒；甘，温，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "昆布",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "咸，寒，无毒",
+        "咸，寒，滑，无毒"
+      ],
+      "final_value": "咸，寒，无毒；咸，寒，滑，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "梅",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "咸，平，无毒",
+        "酸，平，无毒"
+      ],
+      "final_value": "咸，平，无毒；酸，平，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "殷",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，温，无毒",
+        "辛，温，无毒"
+      ],
+      "final_value": "甘，温，无毒；辛，温，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "浮石",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "咸，平，无毒",
+        "咸，寒，无毒"
+      ],
+      "final_value": "咸，平，无毒；咸，寒，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "漆",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，温，无毒",
+        "辛，平，有毒"
+      ],
+      "final_value": "辛，温，无毒；辛，平，有毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "理石",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，寒，无毒",
+        "辛，无"
+      ],
+      "final_value": "辛，寒，无毒；辛，无",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "瓜蒂",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，寒，无毒",
+        "苦，寒，有毒"
+      ],
+      "final_value": "甘，寒，无毒；苦，寒，有毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "白杨",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "苦，寒，无毒",
+        "苦，平，有小毒"
+      ],
+      "final_value": "苦，寒，无毒；苦，平，有小毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "石硫青",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，温，无毒",
+        "酸，温，无毒"
+      ],
+      "final_value": "辛，温，无毒；酸，温，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "粳",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，寒，无毒",
+        "甘，温，无毒"
+      ],
+      "final_value": "甘，寒，无毒；甘，温，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "绿豆",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "甘，寒，无毒"
+      ],
+      "final_value": "甘，平，无毒；甘，寒，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "荷",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "苦，温，无毒",
+        "辛，温，有小毒"
+      ],
+      "final_value": "苦，温，无毒；辛，温，有小毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "菌",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "苦，平，无毒",
+        "咸，平，有小毒"
+      ],
+      "final_value": "苦，平，无毒；咸，平，有小毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "落雁木",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "咸，平，无毒",
+        "苦，平，无毒"
+      ],
+      "final_value": "咸，平，无毒；苦，平，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "葳蕤",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "甘，温，无毒"
+      ],
+      "final_value": "甘，平，无毒；甘，温，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "解毒子",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，温，无毒",
+        "辛，平，无毒"
+      ],
+      "final_value": "辛，温，无毒；辛，平，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "金星石",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，寒，无毒",
+        "甘，温，无毒"
+      ],
+      "final_value": "甘，寒，无毒；甘，温，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "阿月浑子",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，",
+        "辛，温，涩，无毒"
+      ],
+      "final_value": "辛，；辛，温，涩，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "鹤虱",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "苦，平，无毒",
+        "苦，寒，有小毒"
+      ],
+      "final_value": "苦，平，无毒；苦，寒，有小毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "麋",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，温，无毒",
+        "甘，热，无毒"
+      ],
+      "final_value": "甘，温，无毒；甘，热，无毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "黄环",
+      "attribute": "PROPERTY",
+      "category": "low_risk",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "苦，平，有毒",
+        "苦，寒，有小毒"
+      ],
+      "final_value": "苦，平，有毒；苦，寒，有小毒",
+      "reason": "low_risk"
+    },
+    {
+      "herb": "李",
+      "attribute": "PROPERTY",
+      "category": "equivalent_variant",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "苦，寒，无毒",
+        "寒，无毒"
+      ],
+      "final_value": "苦，寒，无毒；寒，无毒",
+      "reason": "equivalent_variant"
+    },
+    {
+      "herb": "枣",
+      "attribute": "PROPERTY",
+      "category": "equivalent_variant",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘，平，无毒",
+        "甘"
+      ],
+      "final_value": "甘，平，无毒；甘",
+      "reason": "equivalent_variant"
+    },
+    {
+      "herb": "柑",
+      "attribute": "PROPERTY",
+      "category": "equivalent_variant",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "甘",
+        "甘，寒，无毒"
+      ],
+      "final_value": "甘；甘，寒，无毒",
+      "reason": "equivalent_variant"
+    },
+    {
+      "herb": "桂",
+      "attribute": "PROPERTY",
+      "category": "equivalent_variant",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，温，无毒",
+        "辛，无毒"
+      ],
+      "final_value": "辛，温，无毒；辛，无毒",
+      "reason": "equivalent_variant"
+    },
+    {
+      "herb": "独用将军",
+      "attribute": "PROPERTY",
+      "category": "equivalent_variant",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "辛，温，无毒",
+        "辛，无毒"
+      ],
+      "final_value": "辛，温，无毒；辛，无毒",
+      "reason": "equivalent_variant"
+    },
+    {
+      "herb": "白青",
+      "attribute": "PROPERTY",
+      "category": "equivalent_variant",
+      "status": "RESOLVED",
+      "action": "已结案：完整保留全部候选异文，未合并为单一值",
+      "candidate_values": [
+        "咸，平，无毒",
+        "咸，无毒"
+      ],
+      "final_value": "咸，平，无毒；咸，无毒",
+      "reason": "equivalent_variant"
+    }
+  ]
+}

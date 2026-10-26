@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "gold_file": "property_relation_gold_v1.json",
+  "gold_sha256": "415ddea43e6eba4df07c22da3914205e30006d77b519593858ff62e20480675d",
+  "population_size": 1005,
+  "population_definition": "prelabeled_labelstudio.json 中 PROPERTY 标注，按 (药材名, 完整性味短语) 去重",
+  "reviewed_unique": 706,
+  "coverage": 0.7025,
+  "gold_records": 515,
+  "pending_records": 490,
+  "legacy_unmapped_records": 30,
+  "conflicts": 2,
+  "error_rate_500_batch": {
+    "errors": 61,
+    "judged": 500,
+    "rate": 0.122,
+    "wilson_95ci": [
+      0.0962,
+      0.1536
+    ],
+    "note": "唯一内部一致且全填的一批；其余两批只标错误不标正确，其表面错误率不可用"
+  },
+  "source_workbooks": {
+    "随机药材性质关系审核.xlsx": "a25b9bbf0974bc9d0459c68d07641efe67f4cef14ff4713ec001184f6320f3cb",
+    "随机药材性质关系审核_300例.xlsx": "bdc8ca47aed1c2e67afb5ab729d03154a61352dbe18c021e2f9204a64de2be63",
+    "随机药材性质关系审核_300例_药性更正补全.xlsx": "0b6df25c14341b5092fbb9b25af6e9578590c71b1890b99a9b5b0662286545ee",
+    "随机药材性质关系审核_500例.xlsx": "dafa090125916c0365ba909e6d4c6b55937c2bc8354ae8d4da13ef9dcd83141a",
+    "随机药材性质关系审核_500例_药性更正补全.xlsx": "70769510f503ed3b77a6cdf9272c6a4769ffa396185b4f1a8fb743f26de2ec08",
+    "随机药材性质关系审核_性质更正补全.xlsx": "b3b93e3ce6080ab4110663a84c81637ed24f3b10b9f285695a90b2e2ec6b9290"
+  },
+  "limitations": [
+    "关系级而非字符级：不能用于实体边界 F1 评测",
+    "单人单遍，无独立性，无标注者一致性（κ）",
+    "reviewer / reviewed_at 尚未登记",
+    "覆盖率见 coverage；未达全覆盖，不可直接当训练集金标"
+  ]
+}

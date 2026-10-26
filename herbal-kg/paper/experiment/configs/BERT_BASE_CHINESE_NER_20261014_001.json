@@ -1,0 +1,64 @@
+{
+  "experiment_id": "BERT_BASE_CHINESE_NER_20261014_001",
+  "run_summary_saved_at": "2026-10-14T17:00:25+08:00",
+  "task": "character-level BIO NER",
+  "model": {
+    "provider": "ModelScope",
+    "repository": "AI-ModelScope/bert-base-chinese",
+    "revision": "master (content pinned by SHA-256)",
+    "checkpoint_type": "BertForMaskedLM; token-classification head initialized randomly and fine-tuned",
+    "weights_sha256": "8A693DB616EAF647ED2BFE531E1FA446637358FC108A8BF04E8D4DB17E837EE9",
+    "config_sha256": "88AF762CFB15FA9CE183C84DCBFDC9D635196BA635DFE81F265FDD21D67F4C4C",
+    "fine_tuned_weights_path": "%LOCALAPPDATA%/bencao-experiments/runs/BERT_BASE_CHINESE_NER_20261014_001/best_model/model.safetensors",
+    "fine_tuned_weights_sha256": "C92CC71AC97FABB400D20EB7D4180DC94B246962B3EDE2DBC195B8DAFCB37DDA"
+  },
+  "data": {
+    "source": "labeled_bio.json (silver auto-labels)",
+    "split_method": "frozen medicine-grouped 80/10/10 split, seed 20261014; validation is not human-verified gold",
+    "train_file": "论文研究/experiment/splits/train_silver.json",
+    "train_samples": 4997,
+    "train_sha256": "983C4D2B65F0CC6CA4AFBCD51C2F0E4910195F6664AD121262D1E9ECDA6AA604",
+    "validation_file": "论文研究/experiment/splits/validation_silver.json",
+    "validation_samples": 630,
+    "validation_sha256": "486C05E16EBF0F3DE2AB9D254DD0C3047F426F135B51BE0B64FB262C76ED8F18",
+    "maximum_characters": 150,
+    "whitespace_policy": "Whitespace characters and their labels are jointly omitted before tokenization and scoring."
+  },
+  "training": {
+    "seed": 20261014,
+    "epochs": 3,
+    "batch_size": 16,
+    "learning_rate": 0.00003,
+    "optimizer": "AdamW",
+    "precision": "CUDA autocast FP16",
+    "repeat_count": 1,
+    "script": "论文研究/experiment/scripts/run_ner_transformer.py",
+    "script_sha256": "B638B74E2A2061962F88C6A91EFC7504EAA555AF7E98C02C12903E23F7112102"
+  },
+  "environment": {
+    "os": "Windows 11 10.0.22631",
+    "python": "3.12.6",
+    "pytorch": "2.6.0+cu124",
+    "transformers": "4.57.1",
+    "cuda_runtime": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 8 GiB",
+    "environment_path": "%LOCALAPPDATA%/bencao-experiments/cuda-venv"
+  },
+  "measurements": {
+    "training_and_validation_loop_seconds_excluding_model_load_and_tokenization": 119.8422,
+    "best_validation_eval_seconds": 1.0753,
+    "best_validation_samples_per_second": 585.87,
+    "peak_cuda_allocated_bytes": 2450502144,
+    "peak_cpu_ram": "N/A",
+    "full_command_wall_clock_seconds": "N/A; not captured"
+  },
+  "cost": {
+    "currency": "CNY",
+    "api_cost": 0,
+    "cloud_compute_cost": 0,
+    "electricity_cost": "N/A; energy not metered",
+    "known_billable_cost": 0,
+    "total_cost": "N/A; local electricity and hardware amortization not measured",
+    "notes": "Local GPU training/inference. Base weights downloaded from ModelScope (411,577,189 bytes); no API was called."
+  }
+}

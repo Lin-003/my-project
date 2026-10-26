@@ -1,0 +1,97 @@
+{
+  "experiment_group": "encoder_NER_repeats_20261015",
+  "task": "character-level BIO NER",
+  "data": {
+    "train": "论文研究/experiment/splits/train_silver.json",
+    "train_samples": 4997,
+    "train_sha256": "983C4D2B65F0CC6CA4AFBCD51C2F0E4910195F6664AD121262D1E9ECDA6AA604",
+    "validation": "论文研究/experiment/splits/validation_silver.json",
+    "validation_samples": 630,
+    "validation_sha256": "486C05E16EBF0F3DE2AB9D254DD0C3047F426F135B51BE0B64FB262C76ED8F18",
+    "split": "fixed medicine-grouped 80/10/10 split from labeled_bio.json; silver annotations, not human-verified gold",
+    "split_seed": 20261014
+  },
+  "common_training": {
+    "seeds": [20261014, 20261015, 20261016],
+    "epochs": 3,
+    "batch_size": 16,
+    "optimizer": "AdamW",
+    "learning_rate": 0.00003,
+    "max_non_whitespace_characters": 150,
+    "precision": "CUDA autocast FP16",
+    "metrics": "entity-level Micro P/R/F1 from existing train_ner_full._metrics",
+    "script": "论文研究/experiment/scripts/run_ner_transformer.py",
+    "script_sha256_for_runs_20261015": "8A4F2D39E5B8AE7C67CE33DC2FB746B759BA401B3E63152B52514113ED7DD04A",
+    "corrected_evaluator_script_sha256": "795389B5077EB4312DA8132C05C084A71EC7E767C886BCD3B5AC80B4271203CF"
+  },
+  "environment": {
+    "os": "Windows 11 10.0.22631",
+    "python": "3.12.6",
+    "pytorch": "2.6.0+cu124",
+    "transformers": "4.57.1",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 8 GiB",
+    "environment_path": "%LOCALAPPDATA%/bencao-experiments/cuda-venv"
+  },
+  "models": [
+    {
+      "name": "BERT base Chinese",
+      "source": "ModelScope AI-ModelScope/bert-base-chinese@master",
+      "base_weights_sha256": "8A693DB616EAF647ED2BFE531E1FA446637358FC108A8BF04E8D4DB17E837EE9",
+      "runs": [
+        "BERT_BASE_CHINESE_NER_20261014_001",
+        "BERT_BASE_CHINESE_NER_20261015_002",
+        "BERT_BASE_CHINESE_NER_20261015_003"
+      ],
+      "micro_f1_mean": 0.901346,
+      "micro_f1_sample_sd": 0.004088
+    },
+    {
+      "name": "Chinese MacBERT base",
+      "source": "ModelScope hfl/chinese-macbert-base@master",
+      "base_weights_sha256": "DB0506D985574B80C33EEC1CF13BD4C130585568753175871095CA13DBAD9E23",
+      "runs": [
+        "MACBERT_CHINESE_NER_20261015_001",
+        "MACBERT_CHINESE_NER_20261015_002",
+        "MACBERT_CHINESE_NER_20261015_003"
+      ],
+      "micro_f1_mean": 0.899934,
+      "micro_f1_sample_sd": 0.004424
+    },
+    {
+      "name": "Chinese ELECTRA base discriminator",
+      "source": "ModelScope hfl/chinese-electra-180g-base-discriminator@master",
+      "base_weights_sha256": "5A550CF3A3BEF6374AAEB65710897486B50BEF6DE5FC8F6ECF8D986FF01AD4B6",
+      "runs": [
+        "ELECTRA_CHINESE_NER_20261015_001",
+        "ELECTRA_CHINESE_NER_20261015_002",
+        "ELECTRA_CHINESE_NER_20261015_003"
+      ],
+      "micro_f1_mean": 0.893693,
+      "micro_f1_sample_sd": 0.006578
+    },
+    {
+      "name": "Chinese ELECTRA small discriminator",
+      "source": "ModelScope hfl/chinese-electra-180g-small-discriminator@master",
+      "hidden_size": 256,
+      "layers": 12,
+      "base_weights_bytes": 49439914,
+      "base_weights_sha256": "45C0A4519EE767BD58DDD3573B9CEEBB81A2C0FB65919A8B7513B57EE52009B3",
+      "runs": [
+        "ELECTRA_SMALL_CHINESE_NER_20261015_001",
+        "ELECTRA_SMALL_CHINESE_NER_20261015_002",
+        "ELECTRA_SMALL_CHINESE_NER_20261015_003"
+      ],
+      "failed_attempt_log": "论文研究/logs/ELECTRA_SMALL_CHINESE_NER_20261015_003_failed_attempt.log",
+      "micro_f1_mean": 0.764640,
+      "micro_f1_sample_sd": 0.028341
+    }
+  ],
+  "excluded_or_unavailable": {
+    "deepseek_r1_1_5b": "Skipped per request; Ollama reports Qwen2 family.",
+    "internlm2_1_8b": "Not downloaded: transfer was about 40 KB/s with over 3 hours estimated remaining.",
+    "roberta": "No reachable ModelScope repository confirmed during this run.",
+    "ernie": "No reachable ModelScope repository confirmed during this run."
+  },
+  "cost_policy": "Local runs only. No API calls or cloud inference. API/electricity charges are not recorded per request."
+}

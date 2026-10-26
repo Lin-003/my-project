@@ -1,0 +1,946 @@
+[
+  {
+    "id": "PROPERTY:丹黍米",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "丹黍米",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘",
+      "辛，热，有小毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:伏鸡子根",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "伏鸡子根",
+    "attribute": "PROPERTY",
+    "values": [
+      "苦，寒，无毒",
+      "辛，温，有小毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:光明盐",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "光明盐",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "咸"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:占斯",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "占斯",
+    "attribute": "PROPERTY",
+    "values": [
+      "苦，温，无毒",
+      "辛，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:含水藤",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "含水藤",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "甘，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:土菌",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "土菌",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "甘，寒，有毒",
+      "苦，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:地锦",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "地锦",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "辛，平，无毒",
+      "苦，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:堇",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "堇",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，寒，无毒",
+      "堇，有"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:密陀僧",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "密陀僧",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "辛，平，有小毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:山韭",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "山韭",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，温，无毒",
+      "咸，寒，涩，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:当归",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "当归",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，温，无毒",
+      "辛，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:徐长卿",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "徐长卿",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，温，无毒",
+      "咸，平，有毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:忍冬",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "忍冬",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "甘，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:扁青",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "扁青",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "寒，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:无患子",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "无患子",
+    "attribute": "PROPERTY",
+    "values": [
+      "微",
+      "苦，平，有小毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:昆布",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "昆布",
+    "attribute": "PROPERTY",
+    "values": [
+      "咸，寒，无毒",
+      "咸，寒，滑，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:李",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "李",
+    "attribute": "PROPERTY",
+    "values": [
+      "苦，寒，无毒",
+      "寒，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:枣",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "枣",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "甘"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:柑",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "柑",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘",
+      "甘，寒，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:柚",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "柚",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，平，无毒",
+      "酸，寒，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:桂",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "桂",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，温，无毒",
+      "辛，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:梅",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "梅",
+    "attribute": "PROPERTY",
+    "values": [
+      "咸，平，无毒",
+      "酸，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:榆仁酱",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "榆仁酱",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛",
+      "美，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:殷",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "殷",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，温，无毒",
+      "辛，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:河边木",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "河边木",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "甘，寒，无毒",
+      "辛，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:浮石",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "浮石",
+    "attribute": "PROPERTY",
+    "values": [
+      "咸，平，无毒",
+      "咸，寒，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:漆",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "漆",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，温，无毒",
+      "辛，平，有毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:牡丹",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "牡丹",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，寒，无毒",
+      "苦，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:独用将军",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "独用将军",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，温，无毒",
+      "辛，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:理石",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "理石",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，寒，无毒",
+      "辛，无"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:瓜蒂",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "瓜蒂",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，寒，无毒",
+      "苦，寒，有毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:白杨",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "白杨",
+    "attribute": "PROPERTY",
+    "values": [
+      "苦，寒，无毒",
+      "苦，平，有小毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:白药子",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "白药子",
+    "attribute": "PROPERTY",
+    "values": [
+      "苦，寒，无毒",
+      "辛，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:白青",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "白青",
+    "attribute": "PROPERTY",
+    "values": [
+      "咸，平，无毒",
+      "咸，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:石硫青",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "石硫青",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，温，无毒",
+      "酸，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:石香",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "石香",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛",
+      "香，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:石龙芮",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "石龙芮",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，寒，无毒",
+      "苦，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:砂",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "砂",
+    "attribute": "PROPERTY",
+    "values": [
+      "苦，寒，无毒",
+      "辛，温，有毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:粳",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "粳",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，寒，无毒",
+      "甘，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:续断",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "续断",
+    "attribute": "PROPERTY",
+    "values": [
+      "苦，",
+      "辛，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:绿豆",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "绿豆",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "甘，寒，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:茜草",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "茜草",
+    "attribute": "PROPERTY",
+    "values": [
+      "咸，平，无毒",
+      "苦，寒，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:荷",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "荷",
+    "attribute": "PROPERTY",
+    "values": [
+      "苦，温，无毒",
+      "辛，温，有小毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:莳萝",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "莳萝",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，温，无毒",
+      "苦，温，无毒",
+      "辛，温，无毒",
+      "辛，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:菌",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "菌",
+    "attribute": "PROPERTY",
+    "values": [
+      "苦，平，无毒",
+      "咸，平，有小毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:菟丝子",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "菟丝子",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "辛"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:落雁木",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "落雁木",
+    "attribute": "PROPERTY",
+    "values": [
+      "咸，平，无毒",
+      "苦，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:葳蕤",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "葳蕤",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "甘，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:蓖麻",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "蓖麻",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，平，有小毒",
+      "苦，寒，有毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:藜芦",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "藜芦",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，寒，有毒",
+      "苦，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:蚕",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "蚕",
+    "attribute": "PROPERTY",
+    "values": [
+      "咸",
+      "辛，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:蛇含",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "蛇含",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，寒，无毒",
+      "苦"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:蛇床",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "蛇床",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，无毒",
+      "苦，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:蜻蛉",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "蜻蛉",
+    "attribute": "PROPERTY",
+    "values": [
+      "寒，无毒",
+      "微"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:蠡实",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "蠡实",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "辛，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:解毒子",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "解毒子",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，温，无毒",
+      "辛，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:豕",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "豕",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，平，有小毒",
+      "寒，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:赤箭",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "赤箭",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "辛，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:通草",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "通草",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，寒，无毒",
+      "辛，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:酸模",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "酸模",
+    "attribute": "PROPERTY",
+    "values": [
+      "酸，平，无毒",
+      "咸，温，无毒",
+      "酸，寒，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:醍醐菜",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "醍醐菜",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "甘，温，无毒",
+      "辛，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:金星石",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "金星石",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，寒，无毒",
+      "甘，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:铁线草",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "铁线草",
+    "attribute": "PROPERTY",
+    "values": [
+      "苦，平，无毒",
+      "微"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:铅丹",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "铅丹",
+    "attribute": "PROPERTY",
+    "values": [
+      "咸",
+      "辛，"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:阿月浑子",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "阿月浑子",
+    "attribute": "PROPERTY",
+    "values": [
+      "辛，",
+      "辛，温，涩，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:青鱼",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "青鱼",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "苦，寒，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:风延母",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "风延母",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，寒，无毒",
+      "苦，平，有小毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:食盐",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "食盐",
+    "attribute": "PROPERTY",
+    "values": [
+      "咸，寒，无毒",
+      "辛，寒，无毒",
+      "咸，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:马",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "马",
+    "attribute": "PROPERTY",
+    "values": [
+      "温，无毒",
+      "微"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:马兰",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "马兰",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，温，无毒",
+      "辛，平，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:鲍鱼",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "鲍鱼",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "辛，臭，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:鲤鱼",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "鲤鱼",
+    "attribute": "PROPERTY",
+    "values": [
+      "咸，平，无毒",
+      "甘，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:鲩鱼",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "鲩鱼",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，温，无毒",
+      "苦，寒，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:鸽",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "鸽",
+    "attribute": "PROPERTY",
+    "values": [
+      "咸，平，无毒",
+      "辛，温，微毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:鹤虱",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "鹤虱",
+    "attribute": "PROPERTY",
+    "values": [
+      "苦，平，无毒",
+      "苦，寒，有小毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:麋",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "麋",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，温，无毒",
+      "甘，热，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:黄环",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "黄环",
+    "attribute": "PROPERTY",
+    "values": [
+      "苦，平，有毒",
+      "苦，寒，有小毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  },
+  {
+    "id": "PROPERTY:龙脑香",
+    "type": "PROPERTY_VALUE_CONFLICT",
+    "subject": "龙脑香",
+    "attribute": "PROPERTY",
+    "values": [
+      "甘，平，无毒",
+      "辛，温，无毒"
+    ],
+    "status": "NEEDS_REVIEW",
+    "reason": "同一药物存在多个不同性味/毒性属性值"
+  }
+]

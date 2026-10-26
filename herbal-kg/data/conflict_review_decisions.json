@@ -1,0 +1,1426 @@
+{
+  "summary": {
+    "total": 78,
+    "counts": {
+      "real_conflict": 39,
+      "low_risk": 26,
+      "needs_human_review": 7,
+      "equivalent_variant": 6
+    },
+    "by_category": [
+      {
+        "category": "equivalent_variant",
+        "count": 6,
+        "examples": [
+          "李",
+          "枣",
+          "柑",
+          "桂",
+          "独用将军",
+          "白青"
+        ]
+      },
+      {
+        "category": "low_risk",
+        "count": 26,
+        "examples": [
+          "含水藤",
+          "地锦",
+          "密陀僧",
+          "当归",
+          "忍冬",
+          "昆布",
+          "梅",
+          "殷"
+        ]
+      },
+      {
+        "category": "real_conflict",
+        "count": 39,
+        "examples": [
+          "丹黍米",
+          "伏鸡子根",
+          "光明盐",
+          "占斯",
+          "土菌",
+          "山韭",
+          "徐长卿",
+          "扁青"
+        ]
+      },
+      {
+        "category": "needs_human_review",
+        "count": 7,
+        "examples": [
+          "堇",
+          "无患子",
+          "榆仁酱",
+          "石香",
+          "蜻蛉",
+          "铁线草",
+          "马"
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {
+      "subject": "丹黍米",
+      "values": [
+        "甘",
+        "辛，热，有小毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘",
+          "value_b": "辛，热，有小毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "伏鸡子根",
+      "values": [
+        "苦，寒，无毒",
+        "辛，温，有小毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "苦，寒，无毒",
+          "value_b": "辛，温，有小毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "光明盐",
+      "values": [
+        "甘，平，无毒",
+        "咸"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "咸",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "占斯",
+      "values": [
+        "苦，温，无毒",
+        "辛，平，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "苦，温，无毒",
+          "value_b": "辛，平，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "含水藤",
+      "values": [
+        "甘，平，无毒",
+        "甘，温，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "甘，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "土菌",
+      "values": [
+        "甘，平，无毒",
+        "甘，寒，有毒",
+        "苦，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "甘，寒，有毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        },
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "苦，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        },
+        {
+          "value_a": "甘，寒，有毒",
+          "value_b": "苦，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "地锦",
+      "values": [
+        "甘，平，无毒",
+        "辛，平，无毒",
+        "苦，平，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "辛，平，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        },
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "苦，平，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        },
+        {
+          "value_a": "辛，平，无毒",
+          "value_b": "苦，平，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "堇",
+      "values": [
+        "甘，寒，无毒",
+        "堇，有"
+      ],
+      "category": "needs_human_review",
+      "pairwise": [
+        {
+          "value_a": "甘，寒，无毒",
+          "value_b": "堇，有",
+          "category": "needs_human_review",
+          "reason": "需人工核对：语义差异不够明确"
+        }
+      ]
+    },
+    {
+      "subject": "密陀僧",
+      "values": [
+        "甘，平，无毒",
+        "辛，平，有小毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "辛，平，有小毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "山韭",
+      "values": [
+        "辛，温，无毒",
+        "咸，寒，涩，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "辛，温，无毒",
+          "value_b": "咸，寒，涩，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "当归",
+      "values": [
+        "甘，温，无毒",
+        "辛，温，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "甘，温，无毒",
+          "value_b": "辛，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "徐长卿",
+      "values": [
+        "辛，温，无毒",
+        "咸，平，有毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "辛，温，无毒",
+          "value_b": "咸，平，有毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "忍冬",
+      "values": [
+        "甘，平，无毒",
+        "甘，温，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "甘，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "扁青",
+      "values": [
+        "甘，平，无毒",
+        "寒，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "寒，无毒",
+          "category": "real_conflict",
+          "reason": "寒温属性方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "无患子",
+      "values": [
+        "微",
+        "苦，平，有小毒"
+      ],
+      "category": "needs_human_review",
+      "pairwise": [
+        {
+          "value_a": "微",
+          "value_b": "苦，平，有小毒",
+          "category": "needs_human_review",
+          "reason": "需人工核对：语义差异不够明确"
+        }
+      ]
+    },
+    {
+      "subject": "昆布",
+      "values": [
+        "咸，寒，无毒",
+        "咸，寒，滑，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "咸，寒，无毒",
+          "value_b": "咸，寒，滑，无毒",
+          "category": "low_risk",
+          "reason": "属性主轴相同，差异为扩展/省略，低风险"
+        }
+      ]
+    },
+    {
+      "subject": "李",
+      "values": [
+        "苦，寒，无毒",
+        "寒，无毒"
+      ],
+      "category": "equivalent_variant",
+      "pairwise": [
+        {
+          "value_a": "苦，寒，无毒",
+          "value_b": "寒，无毒",
+          "category": "equivalent_variant",
+          "reason": "同义/写法差异，建议合并"
+        }
+      ]
+    },
+    {
+      "subject": "枣",
+      "values": [
+        "甘，平，无毒",
+        "甘"
+      ],
+      "category": "equivalent_variant",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "甘",
+          "category": "equivalent_variant",
+          "reason": "同义/写法差异，建议合并"
+        }
+      ]
+    },
+    {
+      "subject": "柑",
+      "values": [
+        "甘",
+        "甘，寒，无毒"
+      ],
+      "category": "equivalent_variant",
+      "pairwise": [
+        {
+          "value_a": "甘",
+          "value_b": "甘，寒，无毒",
+          "category": "equivalent_variant",
+          "reason": "同义/写法差异，建议合并"
+        }
+      ]
+    },
+    {
+      "subject": "柚",
+      "values": [
+        "辛，平，无毒",
+        "酸，寒，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "辛，平，无毒",
+          "value_b": "酸，寒，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "桂",
+      "values": [
+        "辛，温，无毒",
+        "辛，无毒"
+      ],
+      "category": "equivalent_variant",
+      "pairwise": [
+        {
+          "value_a": "辛，温，无毒",
+          "value_b": "辛，无毒",
+          "category": "equivalent_variant",
+          "reason": "同义/写法差异，建议合并"
+        }
+      ]
+    },
+    {
+      "subject": "梅",
+      "values": [
+        "咸，平，无毒",
+        "酸，平，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "咸，平，无毒",
+          "value_b": "酸，平，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "榆仁酱",
+      "values": [
+        "辛",
+        "美，温，无毒"
+      ],
+      "category": "needs_human_review",
+      "pairwise": [
+        {
+          "value_a": "辛",
+          "value_b": "美，温，无毒",
+          "category": "needs_human_review",
+          "reason": "需人工核对：语义差异不够明确"
+        }
+      ]
+    },
+    {
+      "subject": "殷",
+      "values": [
+        "甘，温，无毒",
+        "辛，温，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "甘，温，无毒",
+          "value_b": "辛，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "河边木",
+      "values": [
+        "甘，平，无毒",
+        "甘，寒，无毒",
+        "辛，平，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "甘，寒，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        },
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "辛，平，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        },
+        {
+          "value_a": "甘，寒，无毒",
+          "value_b": "辛，平，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "浮石",
+      "values": [
+        "咸，平，无毒",
+        "咸，寒，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "咸，平，无毒",
+          "value_b": "咸，寒，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "漆",
+      "values": [
+        "辛，温，无毒",
+        "辛，平，有毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "辛，温，无毒",
+          "value_b": "辛，平，有毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "牡丹",
+      "values": [
+        "辛，寒，无毒",
+        "苦，平，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "辛，寒，无毒",
+          "value_b": "苦，平，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "独用将军",
+      "values": [
+        "辛，温，无毒",
+        "辛，无毒"
+      ],
+      "category": "equivalent_variant",
+      "pairwise": [
+        {
+          "value_a": "辛，温，无毒",
+          "value_b": "辛，无毒",
+          "category": "equivalent_variant",
+          "reason": "同义/写法差异，建议合并"
+        }
+      ]
+    },
+    {
+      "subject": "理石",
+      "values": [
+        "辛，寒，无毒",
+        "辛，无"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "辛，寒，无毒",
+          "value_b": "辛，无",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "瓜蒂",
+      "values": [
+        "甘，寒，无毒",
+        "苦，寒，有毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "甘，寒，无毒",
+          "value_b": "苦，寒，有毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "白杨",
+      "values": [
+        "苦，寒，无毒",
+        "苦，平，有小毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "苦，寒，无毒",
+          "value_b": "苦，平，有小毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "白药子",
+      "values": [
+        "苦，寒，无毒",
+        "辛，温，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "苦，寒，无毒",
+          "value_b": "辛，温，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "白青",
+      "values": [
+        "咸，平，无毒",
+        "咸，无毒"
+      ],
+      "category": "equivalent_variant",
+      "pairwise": [
+        {
+          "value_a": "咸，平，无毒",
+          "value_b": "咸，无毒",
+          "category": "equivalent_variant",
+          "reason": "同义/写法差异，建议合并"
+        }
+      ]
+    },
+    {
+      "subject": "石硫青",
+      "values": [
+        "辛，温，无毒",
+        "酸，温，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "辛，温，无毒",
+          "value_b": "酸，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "石香",
+      "values": [
+        "辛",
+        "香，温，无毒"
+      ],
+      "category": "needs_human_review",
+      "pairwise": [
+        {
+          "value_a": "辛",
+          "value_b": "香，温，无毒",
+          "category": "needs_human_review",
+          "reason": "需人工核对：语义差异不够明确"
+        }
+      ]
+    },
+    {
+      "subject": "石龙芮",
+      "values": [
+        "甘，寒，无毒",
+        "苦，平，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，寒，无毒",
+          "value_b": "苦，平，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "砂",
+      "values": [
+        "苦，寒，无毒",
+        "辛，温，有毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "苦，寒，无毒",
+          "value_b": "辛，温，有毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "粳",
+      "values": [
+        "甘，寒，无毒",
+        "甘，温，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "甘，寒，无毒",
+          "value_b": "甘，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "续断",
+      "values": [
+        "苦，",
+        "辛，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "苦，",
+          "value_b": "辛，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "绿豆",
+      "values": [
+        "甘，平，无毒",
+        "甘，寒，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "甘，寒，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "茜草",
+      "values": [
+        "咸，平，无毒",
+        "苦，寒，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "咸，平，无毒",
+          "value_b": "苦，寒，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "荷",
+      "values": [
+        "苦，温，无毒",
+        "辛，温，有小毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "苦，温，无毒",
+          "value_b": "辛，温，有小毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "莳萝",
+      "values": [
+        "甘，温，无毒",
+        "苦，温，无毒",
+        "辛，温，无毒",
+        "辛，平，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，温，无毒",
+          "value_b": "苦，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        },
+        {
+          "value_a": "甘，温，无毒",
+          "value_b": "辛，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        },
+        {
+          "value_a": "甘，温，无毒",
+          "value_b": "辛，平，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        },
+        {
+          "value_a": "苦，温，无毒",
+          "value_b": "辛，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        },
+        {
+          "value_a": "苦，温，无毒",
+          "value_b": "辛，平，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        },
+        {
+          "value_a": "辛，温，无毒",
+          "value_b": "辛，平，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "菌",
+      "values": [
+        "苦，平，无毒",
+        "咸，平，有小毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "苦，平，无毒",
+          "value_b": "咸，平，有小毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "菟丝子",
+      "values": [
+        "甘，平，无毒",
+        "辛"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "辛",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "落雁木",
+      "values": [
+        "咸，平，无毒",
+        "苦，平，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "咸，平，无毒",
+          "value_b": "苦，平，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "葳蕤",
+      "values": [
+        "甘，平，无毒",
+        "甘，温，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "甘，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "蓖麻",
+      "values": [
+        "辛，平，有小毒",
+        "苦，寒，有毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "辛，平，有小毒",
+          "value_b": "苦，寒，有毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "藜芦",
+      "values": [
+        "辛，寒，有毒",
+        "苦，平，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "辛，寒，有毒",
+          "value_b": "苦，平，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "蚕",
+      "values": [
+        "咸",
+        "辛，平，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "咸",
+          "value_b": "辛，平，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "蛇含",
+      "values": [
+        "辛，寒，无毒",
+        "苦"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "辛，寒，无毒",
+          "value_b": "苦",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "蛇床",
+      "values": [
+        "甘，无毒",
+        "苦，平，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，无毒",
+          "value_b": "苦，平，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "蜻蛉",
+      "values": [
+        "寒，无毒",
+        "微"
+      ],
+      "category": "needs_human_review",
+      "pairwise": [
+        {
+          "value_a": "寒，无毒",
+          "value_b": "微",
+          "category": "needs_human_review",
+          "reason": "需人工核对：语义差异不够明确"
+        }
+      ]
+    },
+    {
+      "subject": "蠡实",
+      "values": [
+        "甘，平，无毒",
+        "辛，温，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "辛，温，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "解毒子",
+      "values": [
+        "辛，温，无毒",
+        "辛，平，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "辛，温，无毒",
+          "value_b": "辛，平，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "豕",
+      "values": [
+        "辛，平，有小毒",
+        "寒，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "辛，平，有小毒",
+          "value_b": "寒，无毒",
+          "category": "real_conflict",
+          "reason": "寒温属性方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "赤箭",
+      "values": [
+        "甘，平，无毒",
+        "辛，温，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "辛，温，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "通草",
+      "values": [
+        "甘，寒，无毒",
+        "辛，平，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，寒，无毒",
+          "value_b": "辛，平，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "酸模",
+      "values": [
+        "酸，平，无毒",
+        "咸，温，无毒",
+        "酸，寒，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "酸，平，无毒",
+          "value_b": "咸，温，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        },
+        {
+          "value_a": "酸，平，无毒",
+          "value_b": "酸，寒，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        },
+        {
+          "value_a": "咸，温，无毒",
+          "value_b": "酸，寒，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "醍醐菜",
+      "values": [
+        "甘，平，无毒",
+        "甘，温，无毒",
+        "辛，温，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "甘，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        },
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "辛，温，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        },
+        {
+          "value_a": "甘，温，无毒",
+          "value_b": "辛，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "金星石",
+      "values": [
+        "甘，寒，无毒",
+        "甘，温，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "甘，寒，无毒",
+          "value_b": "甘，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "铁线草",
+      "values": [
+        "苦，平，无毒",
+        "微"
+      ],
+      "category": "needs_human_review",
+      "pairwise": [
+        {
+          "value_a": "苦，平，无毒",
+          "value_b": "微",
+          "category": "needs_human_review",
+          "reason": "需人工核对：语义差异不够明确"
+        }
+      ]
+    },
+    {
+      "subject": "铅丹",
+      "values": [
+        "咸",
+        "辛，"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "咸",
+          "value_b": "辛，",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "阿月浑子",
+      "values": [
+        "辛，",
+        "辛，温，涩，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "辛，",
+          "value_b": "辛，温，涩，无毒",
+          "category": "low_risk",
+          "reason": "属性主轴相同，差异为扩展/省略，低风险"
+        }
+      ]
+    },
+    {
+      "subject": "青鱼",
+      "values": [
+        "甘，平，无毒",
+        "苦，寒，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "苦，寒，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "风延母",
+      "values": [
+        "甘，寒，无毒",
+        "苦，平，有小毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，寒，无毒",
+          "value_b": "苦，平，有小毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "食盐",
+      "values": [
+        "咸，寒，无毒",
+        "辛，寒，无毒",
+        "咸，温，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "咸，寒，无毒",
+          "value_b": "辛，寒，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        },
+        {
+          "value_a": "咸，寒，无毒",
+          "value_b": "咸，温，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        },
+        {
+          "value_a": "辛，寒，无毒",
+          "value_b": "咸，温，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "马",
+      "values": [
+        "温，无毒",
+        "微"
+      ],
+      "category": "needs_human_review",
+      "pairwise": [
+        {
+          "value_a": "温，无毒",
+          "value_b": "微",
+          "category": "needs_human_review",
+          "reason": "需人工核对：语义差异不够明确"
+        }
+      ]
+    },
+    {
+      "subject": "马兰",
+      "values": [
+        "甘，温，无毒",
+        "辛，平，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，温，无毒",
+          "value_b": "辛，平，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "鲍鱼",
+      "values": [
+        "甘，平，无毒",
+        "辛，臭，温，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "辛，臭，温，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "鲤鱼",
+      "values": [
+        "咸，平，无毒",
+        "甘，温，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "咸，平，无毒",
+          "value_b": "甘，温，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "鲩鱼",
+      "values": [
+        "甘，温，无毒",
+        "苦，寒，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，温，无毒",
+          "value_b": "苦，寒，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "鸽",
+      "values": [
+        "咸，平，无毒",
+        "辛，温，微毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "咸，平，无毒",
+          "value_b": "辛，温，微毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    },
+    {
+      "subject": "鹤虱",
+      "values": [
+        "苦，平，无毒",
+        "苦，寒，有小毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "苦，平，无毒",
+          "value_b": "苦，寒，有小毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "麋",
+      "values": [
+        "甘，温，无毒",
+        "甘，热，无毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "甘，温，无毒",
+          "value_b": "甘，热，无毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "黄环",
+      "values": [
+        "苦，平，有毒",
+        "苦，寒，有小毒"
+      ],
+      "category": "low_risk",
+      "pairwise": [
+        {
+          "value_a": "苦，平，有毒",
+          "value_b": "苦，寒，有小毒",
+          "category": "low_risk",
+          "reason": "寒温/气味主轴一致，疑为版本或书写差异"
+        }
+      ]
+    },
+    {
+      "subject": "龙脑香",
+      "values": [
+        "甘，平，无毒",
+        "辛，温，无毒"
+      ],
+      "category": "real_conflict",
+      "pairwise": [
+        {
+          "value_a": "甘，平，无毒",
+          "value_b": "辛，温，无毒",
+          "category": "real_conflict",
+          "reason": "气味方向明显不同，属于真正冲突"
+        }
+      ]
+    }
+  ]
+}

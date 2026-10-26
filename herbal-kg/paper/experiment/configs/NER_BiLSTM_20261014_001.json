@@ -1,0 +1,45 @@
+{
+  "experiment_id": "NER_BiLSTM_20261014_001",
+  "run_at": "2026-10-14T16:21:18.7416207+08:00",
+  "purpose": "本地 BiLSTM-CRF NER 基线成本与性能试跑",
+  "model": {
+    "name": "BiLSTM-CRF",
+    "source": "ner_model/ner_model.pt",
+    "checkpoint_sha256": "DA025926CCC9223949F4CBC20BD8B54C056C4AA2EABE81728E5E39D4DBD63EE0",
+    "training_config_from_checkpoint": {
+      "char_embed_dim": 200,
+      "lstm_hidden": 256,
+      "lstm_layers": 2,
+      "dropout": 0.4,
+      "batch_size": 64,
+      "epochs": 8,
+      "learning_rate": 0.001,
+      "weight_decay": 0.00001,
+      "gradient_clip": 5,
+      "seed": 42
+    }
+  },
+  "task": "entity-level NER",
+  "dataset": {
+    "path": "corrected_bio.json",
+    "sha256": "9EEF72699D3B6C430D1E05B8BBAAA08746222747CFB84CB6AE141B158F7EA01B",
+    "split": "eval_ner.py --split; deterministic shuffled 85/15 split, evaluate final 15%",
+    "split_seed": 42,
+    "evaluation_samples": 949
+  },
+  "evaluation": {
+    "command": ".\\.venv\\Scripts\\python.exe eval_ner.py --split",
+    "script_sha256": "0B11DA1D6A626F7A784B61E27E9F50807A2E1B1A1F5DC1A81DFC61AF4B3033AB",
+    "batch_size": 32,
+    "repeat_count": 1,
+    "timing_scope": "evaluation loop includes DataLoader batch processing; excludes model/data loading. Wall clock covers the full Python command."
+  },
+  "cost_accounting": {
+    "currency": "CNY",
+    "api_cost": 0,
+    "billed_cloud_compute_cost": 0,
+    "electricity_cost": null,
+    "total_cost": null,
+    "notes": "Local CPU inference; no external API or billed cloud compute. Electricity/energy was not metered, so total monetary cost is unknown. Hardware amortization excluded."
+  }
+}

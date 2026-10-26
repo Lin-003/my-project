@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#173c36" />
+  <meta name="api-base" content="" />
+  <title>本草纲目 · 知识工作台</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">本</span><div><strong>本草纲目</strong><small>知识工作台</small></div></div>
+      <div class="sidebar-label">研究空间</div>
+      <nav class="nav" id="main-nav">
+        <button class="nav-item active" data-view="overview"><span aria-hidden="true">◈</span><b>总览</b></button>
+        <button class="nav-item" data-view="herbs"><span aria-hidden="true">⌕</span><b>药材检索</b></button>
+        <button class="nav-item" data-view="conflicts"><span aria-hidden="true">!</span><b>冲突审阅</b><em id="pending-badge">0</em></button>
+        <button class="nav-item" data-view="quality"><span aria-hidden="true">◌</span><b>数据质量</b></button>
+      </nav>
+      <div class="sidebar-footer"><div class="status-dot"></div><div><strong>本地数据源</strong><small>JSON · CSV 已连接</small></div></div>
+    </aside>
+    <button class="sidebar-resizer" id="sidebar-resizer" role="separator" aria-orientation="vertical" aria-label="调整侧栏宽度" aria-valuemin="208" aria-valuemax="440" aria-valuenow="258" tabindex="0"></button>
+    <main class="main-content">
+      <header class="topbar"><div><p class="eyebrow">医籍数字化研究台 <span class="live-pill" id="connection-status"><i></i>连接中</span></p><h1 id="page-title">知识总览</h1></div><div class="top-actions"><label class="global-search"><span aria-hidden="true">⌕</span><input id="global-search" aria-label="全局检索" placeholder="检索药材、主治或章节" /><kbd>Ctrl K</kbd></label><button class="avatar" title="研究员账户" aria-label="研究员账户">林</button></div></header>
+      <div id="app" class="view-container"></div>
+    </main>
+  </div>
+  <div id="drawer-root"></div>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

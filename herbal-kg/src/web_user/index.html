@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>本草纲目 · 本草知识门户</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-title">
+      <h1>本草纲目</h1>
+      <p>中医古籍知识门户</p>
+    </div>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="nav-link" data-route="home" href="#/home">首页</a>
+      <a class="nav-link" data-route="search" href="#/search">检索</a>
+      <a class="nav-link" data-route="classics" href="#/classics">原文</a>
+      <a class="nav-link" data-route="me" href="#/me">我的</a>
+    </nav>
+  </header>
+
+  <main id="view" class="view" aria-live="polite"></main>
+
+  <noscript>
+    <p class="muted" style="text-align:center;padding:40px">本页面需要启用 JavaScript 才能使用。</p>
+  </noscript>
+
+  <script src="assets/api.js"></script>
+  <script src="assets/graph.js"></script>
+  <script src="assets/agent.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

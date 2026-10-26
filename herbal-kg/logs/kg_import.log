@@ -1,0 +1,88 @@
+============================================================
+  《本草纲目》知识图谱构建工具
+============================================================
+✅ Neo4j 连接成功
+
+ 加载结构化数据: 本草纲目.json
+  加载: 1601 种药物, 6639 个章节
+
+️  加载标注数据: prelabeled_labelstudio.json
+  加载: 6240 条有标注的任务
+
+ 构建图谱...
+  处理药物: 500/1601 (31%)
+  处理药物: 1000/1601 (62%)
+  处理药物: 1500/1601 (94%)
+  处理药物: 1601/1601 (100%)
+  去重后关系: 22460
+
+   构建完成:
+     药物节点:   1601
+     Alias: 827
+     Book: 6638
+     Formula: 6287
+     Harvest: 557
+     Indication: 611
+     Origin: 602
+     Person: 4456
+     ProcessingMethod: 24
+     Property: 1009
+     总节点:     22612
+     总关系:     21011
+
+ 开始导入 Neo4j...
+
+  创建节点...
+    节点: 8199/8199
+    节点完成: 8199 个
+
+  创建关系...
+    关系: 10000/22460
+    关系: 20000/22460
+    关系完成: 22460 条
+
+============================================================
+   知识图谱概要
+============================================================
+  节点总数:  22612
+    Herb (药物):        1601
+    Book                   6638
+    Formula                6287
+    Person                 4456
+    Property               1009
+    Alias                   827
+    Indication              611
+    Origin                  602
+    Harvest                 557
+    ProcessingMethod         24
+  关系总数:  21011
+    MENTIONED_IN           6638
+    HAS_FORMULA            6287
+    CITED_BY               4456
+    HAS_PROPERTY           1009
+    HAS_ALIAS               827
+    HAS_INDICATION          611
+    HAS_ORIGIN              602
+    HAS_HARVEST             557
+    HAS_PROCESSING           24
+
+  ── 推荐查询 ──
+
+  -- 查看人参的全部信息
+  MATCH (h:Herb {name: '人参'})-[r]->(n)
+  RETURN type(r), n.name LIMIT 50
+
+  -- 找治咳嗽的药
+  MATCH (h:Herb)-[:HAS_INDICATION]->(i:Indication)
+  WHERE i.name CONTAINS '咳嗽'
+  RETURN h.name, collect(i.name)
+
+  -- 性温归肺经的药物
+  MATCH (h:Herb)-[:HAS_PROPERTY]->(p:Property)
+  MATCH (h)-[:HAS_MERIDIAN]->(m:Meridian {name: '肺经'})
+  WHERE p.name CONTAINS '温'
+  RETURN h.name, h.category, p.name
+
+
+✅ 知识图谱导入完成!
+   Neo4j Browser: http://localhost:7474

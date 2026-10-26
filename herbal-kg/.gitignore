@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本地大文件（见 README 第 7 节数据可用性）
+corrected_bio*.json
+labeled_bio*.json
+prelabeled_labelstudio.json
+train_silver.json
+validation_silver.json
+test_review_source.json
+*.pt
+*.doc
+*.docx
+
+# 古籍扫描件与图片原始件（体积过大，本地保留）
+*.tgz
+*.zip
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log.bak

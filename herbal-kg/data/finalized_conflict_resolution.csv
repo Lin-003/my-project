@@ -1,0 +1,79 @@
+herb,attribute,category,status,action,candidate_values,final_value,reason
+丹黍米,PROPERTY,real_conflict,RESOLVED,已结案：保留原有人工裁定,甘 | 辛，热，有小毒,甘，热,real_conflict
+伏鸡子根,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,苦，寒，无毒 | 辛，温，有小毒,苦，寒，无毒；辛，温，有小毒,real_conflict
+光明盐,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 咸,甘，平，无毒；咸,real_conflict
+占斯,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,苦，温，无毒 | 辛，平，无毒,苦，温，无毒；辛，平，无毒,real_conflict
+土菌,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 甘，寒，有毒 | 苦，无毒,甘，平，无毒；甘，寒，有毒；苦，无毒,real_conflict
+山韭,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛，温，无毒 | 咸，寒，涩，无毒,辛，温，无毒；咸，寒，涩，无毒,real_conflict
+徐长卿,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛，温，无毒 | 咸，平，有毒,辛，温，无毒；咸，平，有毒,real_conflict
+扁青,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 寒，无毒,甘，平，无毒；寒，无毒,real_conflict
+柚,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛，平，无毒 | 酸，寒，无毒,辛，平，无毒；酸，寒，无毒,real_conflict
+河边木,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 甘，寒，无毒 | 辛，平，无毒,甘，平，无毒；甘，寒，无毒；辛，平，无毒,real_conflict
+牡丹,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛，寒，无毒 | 苦，平，无毒,辛，寒，无毒；苦，平，无毒,real_conflict
+白药子,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,苦，寒，无毒 | 辛，温，无毒,苦，寒，无毒；辛，温，无毒,real_conflict
+石龙芮,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，寒，无毒 | 苦，平，无毒,甘，寒，无毒；苦，平，无毒,real_conflict
+砂,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,苦，寒，无毒 | 辛，温，有毒,苦，寒，无毒；辛，温，有毒,real_conflict
+续断,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,苦， | 辛，无毒,苦，；辛，无毒,real_conflict
+茜草,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,咸，平，无毒 | 苦，寒，无毒,咸，平，无毒；苦，寒，无毒,real_conflict
+莳萝,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，温，无毒 | 苦，温，无毒 | 辛，温，无毒 | 辛，平，无毒,甘，温，无毒；苦，温，无毒；辛，温，无毒；辛，平，无毒,real_conflict
+菟丝子,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 辛,甘，平，无毒；辛,real_conflict
+蓖麻,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛，平，有小毒 | 苦，寒，有毒,辛，平，有小毒；苦，寒，有毒,real_conflict
+藜芦,PROPERTY,real_conflict,RESOLVED,已结案：保留原有人工裁定,辛，寒，有毒 | 苦，平，无毒,辛，寒，有毒,real_conflict
+蚕,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,咸 | 辛，平，无毒,咸；辛，平，无毒,real_conflict
+蛇含,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛，寒，无毒 | 苦,辛，寒，无毒；苦,real_conflict
+蛇床,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，无毒 | 苦，平，无毒,甘，无毒；苦，平，无毒,real_conflict
+蠡实,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 辛，温，无毒,甘，平，无毒；辛，温，无毒,real_conflict
+豕,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛，平，有小毒 | 寒，无毒,辛，平，有小毒；寒，无毒,real_conflict
+赤箭,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 辛，温，无毒,甘，平，无毒；辛，温，无毒,real_conflict
+通草,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，寒，无毒 | 辛，平，无毒,甘，寒，无毒；辛，平，无毒,real_conflict
+酸模,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,酸，平，无毒 | 咸，温，无毒 | 酸，寒，无毒,酸，平，无毒；咸，温，无毒；酸，寒，无毒,real_conflict
+醍醐菜,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 甘，温，无毒 | 辛，温，无毒,甘，平，无毒；甘，温，无毒；辛，温，无毒,real_conflict
+铅丹,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,咸 | 辛，,咸；辛，,real_conflict
+青鱼,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 苦，寒，无毒,甘，平，无毒；苦，寒，无毒,real_conflict
+风延母,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，寒，无毒 | 苦，平，有小毒,甘，寒，无毒；苦，平，有小毒,real_conflict
+食盐,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,咸，寒，无毒 | 辛，寒，无毒 | 咸，温，无毒,咸，寒，无毒；辛，寒，无毒；咸，温，无毒,real_conflict
+马兰,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，温，无毒 | 辛，平，无毒,甘，温，无毒；辛，平，无毒,real_conflict
+鲍鱼,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 辛，臭，温，无毒,甘，平，无毒；辛，臭，温，无毒,real_conflict
+鲤鱼,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,咸，平，无毒 | 甘，温，无毒,咸，平，无毒；甘，温，无毒,real_conflict
+鲩鱼,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，温，无毒 | 苦，寒，无毒,甘，温，无毒；苦，寒，无毒,real_conflict
+鸽,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,咸，平，无毒 | 辛，温，微毒,咸，平，无毒；辛，温，微毒,real_conflict
+龙脑香,PROPERTY,real_conflict,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 辛，温，无毒,甘，平，无毒；辛，温，无毒,real_conflict
+堇,PROPERTY,needs_human_review,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，寒，无毒 | 堇，有,甘，寒，无毒；堇，有,needs_human_review
+无患子,PROPERTY,needs_human_review,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,微 | 苦，平，有小毒,微；苦，平，有小毒,needs_human_review
+榆仁酱,PROPERTY,needs_human_review,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛 | 美，温，无毒,辛；美，温，无毒,needs_human_review
+石香,PROPERTY,needs_human_review,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛 | 香，温，无毒,辛；香，温，无毒,needs_human_review
+蜻蛉,PROPERTY,needs_human_review,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,寒，无毒 | 微,寒，无毒；微,needs_human_review
+铁线草,PROPERTY,needs_human_review,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,苦，平，无毒 | 微,苦，平，无毒；微,needs_human_review
+马,PROPERTY,needs_human_review,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,温，无毒 | 微,温，无毒；微,needs_human_review
+含水藤,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 甘，温，无毒,甘，平，无毒；甘，温，无毒,low_risk
+地锦,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 辛，平，无毒 | 苦，平，无毒,甘，平，无毒；辛，平，无毒；苦，平，无毒,low_risk
+密陀僧,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 辛，平，有小毒,甘，平，无毒；辛，平，有小毒,low_risk
+当归,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，温，无毒 | 辛，温，无毒,甘，温，无毒；辛，温，无毒,low_risk
+忍冬,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 甘，温，无毒,甘，平，无毒；甘，温，无毒,low_risk
+昆布,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,咸，寒，无毒 | 咸，寒，滑，无毒,咸，寒，无毒；咸，寒，滑，无毒,low_risk
+梅,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,咸，平，无毒 | 酸，平，无毒,咸，平，无毒；酸，平，无毒,low_risk
+殷,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，温，无毒 | 辛，温，无毒,甘，温，无毒；辛，温，无毒,low_risk
+浮石,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,咸，平，无毒 | 咸，寒，无毒,咸，平，无毒；咸，寒，无毒,low_risk
+漆,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛，温，无毒 | 辛，平，有毒,辛，温，无毒；辛，平，有毒,low_risk
+理石,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛，寒，无毒 | 辛，无,辛，寒，无毒；辛，无,low_risk
+瓜蒂,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，寒，无毒 | 苦，寒，有毒,甘，寒，无毒；苦，寒，有毒,low_risk
+白杨,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,苦，寒，无毒 | 苦，平，有小毒,苦，寒，无毒；苦，平，有小毒,low_risk
+石硫青,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛，温，无毒 | 酸，温，无毒,辛，温，无毒；酸，温，无毒,low_risk
+粳,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，寒，无毒 | 甘，温，无毒,甘，寒，无毒；甘，温，无毒,low_risk
+绿豆,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 甘，寒，无毒,甘，平，无毒；甘，寒，无毒,low_risk
+荷,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,苦，温，无毒 | 辛，温，有小毒,苦，温，无毒；辛，温，有小毒,low_risk
+菌,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,苦，平，无毒 | 咸，平，有小毒,苦，平，无毒；咸，平，有小毒,low_risk
+落雁木,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,咸，平，无毒 | 苦，平，无毒,咸，平，无毒；苦，平，无毒,low_risk
+葳蕤,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 甘，温，无毒,甘，平，无毒；甘，温，无毒,low_risk
+解毒子,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛，温，无毒 | 辛，平，无毒,辛，温，无毒；辛，平，无毒,low_risk
+金星石,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，寒，无毒 | 甘，温，无毒,甘，寒，无毒；甘，温，无毒,low_risk
+阿月浑子,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛， | 辛，温，涩，无毒,辛，；辛，温，涩，无毒,low_risk
+鹤虱,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,苦，平，无毒 | 苦，寒，有小毒,苦，平，无毒；苦，寒，有小毒,low_risk
+麋,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，温，无毒 | 甘，热，无毒,甘，温，无毒；甘，热，无毒,low_risk
+黄环,PROPERTY,low_risk,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,苦，平，有毒 | 苦，寒，有小毒,苦，平，有毒；苦，寒，有小毒,low_risk
+李,PROPERTY,equivalent_variant,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,苦，寒，无毒 | 寒，无毒,苦，寒，无毒；寒，无毒,equivalent_variant
+枣,PROPERTY,equivalent_variant,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘，平，无毒 | 甘,甘，平，无毒；甘,equivalent_variant
+柑,PROPERTY,equivalent_variant,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,甘 | 甘，寒，无毒,甘；甘，寒，无毒,equivalent_variant
+桂,PROPERTY,equivalent_variant,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛，温，无毒 | 辛，无毒,辛，温，无毒；辛，无毒,equivalent_variant
+独用将军,PROPERTY,equivalent_variant,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,辛，温，无毒 | 辛，无毒,辛，温，无毒；辛，无毒,equivalent_variant
+白青,PROPERTY,equivalent_variant,RESOLVED,已结案：完整保留全部候选异文，未合并为单一值,咸，平，无毒 | 咸，无毒,咸，平，无毒；咸，无毒,equivalent_variant
