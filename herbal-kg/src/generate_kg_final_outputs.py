@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""生成最终的 KG 导出包：Cypher、更新版 JSON、增量差异表。"""
+"""生成最终的 KG 导出包：Cypher、增强版 JSON、增量差异表。
+
+路径统一说明：原「本草纲目_更新版.json」与「本草纲目_修正增强版.json」内容
+完全相同（前者由后者直接字节拷贝而来），已合并为单一产物，不再生成副本。
+增强版 JSON 由 kg_gold_enrichment.py 写入，本脚本只读取并据此生成差异表。
+"""
 
 import csv
 import json
@@ -10,7 +15,6 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 ORIG_PATH = BASE / '本草纲目.json'
 ENHANCED_PATH = BASE / '本草纲目_修正增强版.json'
-UPDATE_PATH = BASE / '本草纲目_更新版.json'
 CYPHER_PATH = BASE / 'kg_gold.cypher'
 DIFF_JSON_PATH = BASE / 'kg_gold_diff.json'
 DIFF_CSV_PATH = BASE / 'kg_gold_diff.csv'
@@ -76,11 +80,9 @@ def write_csv(rows):
 def main():
     subprocess.run(['python', str(BASE / 'build_kg.py'), '--dump', str(CYPHER_PATH)], check=True)
 
-    if ENHANCED_PATH.exists():
-        enhanced = read_json(ENHANCED_PATH)
-        UPDATE_PATH.write_bytes(ENHANCED_PATH.read_bytes())
-    else:
+    if not ENHANCED_PATH.exists():
         raise FileNotFoundError(f'未找到增强版 JSON: {ENHANCED_PATH}')
+    enhanced = read_json(ENHANCED_PATH)
 
     orig = read_json(ORIG_PATH)
     diff_rows = build_diff(orig, enhanced)
@@ -89,7 +91,7 @@ def main():
 
     print(json.dumps({
         'cypher': str(CYPHER_PATH),
-        'update_json': str(UPDATE_PATH),
+        'enhanced_json': str(ENHANCED_PATH),
         'diff_json': str(DIFF_JSON_PATH),
         'diff_csv': str(DIFF_CSV_PATH),
         'diff_records': len(diff_rows),

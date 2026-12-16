@@ -3,7 +3,7 @@
 """将修正后的 BIO 金标准数据写入增强版知识图谱数据。"""
 
 import json
-from collections import defaultdict
+from collections import defaultdict, Counter
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
@@ -24,6 +24,59 @@ def load_json(path: Path, default=None):
             return json.load(f)
     except (FileNotFoundError, json.JSONDecodeError):
         return default
+
+
+BUCKET_FOR_TYPE = {
+    'HERB': 'aliases', 'ALIAS': 'aliases', 'PROPERTY': 'properties', 'MERIDIAN': 'meridians',
+    'INDICATION': 'indications', 'FORMULA': 'formulas', 'ORIGIN': 'origins',
+    'PROCESSING': 'processings', 'PART': 'parts', 'HARVEST': 'harvests',
+    'PERSON': 'persons', 'BOOK': 'books',
+}
+MAX_EVIDENCE_PER_VALUE = 5
+
+
+def file_sha256(path: Path, chunk_size=1 << 20):
+    import hashlib
+    digest = hashlib.sha256()
+    with path.open('rb') as fh:
+        for chunk in iter(lambda: fh.read(chunk_size), b''):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def iter_bio_spans(item):
+    """返回 BIO 解码后的 (类型, start, end, 值)，保留字符偏移。"""
+    chars = item.get('chars', [])
+    labels = item.get('labels', [])
+    if len(chars) != len(labels):
+        return []
+    spans = []
+    current_type = None
+    start_index = None
+
+    def finalize(end_index):
+        nonlocal current_type, start_index
+        if current_type and start_index is not None:
+            value = ''.join(chars[start_index:end_index]).strip()
+            if value:
+                spans.append((current_type, start_index, end_index, value))
+        current_type = None
+        start_index = None
+
+    for idx, label in enumerate(labels):
+        if label.startswith('B-'):
+            finalize(idx)
+            current_type = label[2:]
+            start_index = idx
+        elif label.startswith('I-'):
+            if current_type != label[2:]:
+                finalize(idx)
+                current_type = label[2:]
+                start_index = idx
+        elif label == 'O':
+            finalize(idx)
+    finalize(len(labels))
+    return spans
 
 
 def flush_entity(current_type, start_index, end_index, chars, herb_name, value_store):
@@ -68,55 +121,65 @@ def build_gold_entity_map(data):
         if not herb_name:
             continue
 
-        chars = item.get('chars', [])
-        labels = item.get('labels', [])
-        if len(chars) != len(labels):
+        for bio_type, _start, _end, value in iter_bio_spans(item):
+            if bio_type not in ENTITY_TYPES:
+                continue
+            bucket = BUCKET_FOR_TYPE[bio_type]
+            if bucket == 'aliases' and value == herb_name:
+                continue
+            keyed[herb_name][bucket].add(value)
+
+    return keyed
+
+
+def build_gold_evidence_map(data, source_sha256=''):
+    """按值收集可回查证据，用于修正增强版 JSON 的溯源字段。"""
+    keyed = {}
+    for item in data or []:
+        if not isinstance(item, dict):
             continue
+        meta = item.get('meta', {})
+        if isinstance(meta, str):
+            try:
+                meta = json.loads(meta)
+            except json.JSONDecodeError:
+                meta = {}
+        herb_name = str(meta.get('name', '')).strip()
+        if not herb_name:
+            continue
+        section = str(meta.get('section', '') or '')
+        chars = item.get('chars', [])
+        buckets = keyed.setdefault(herb_name, {k: defaultdict(list) for k in BUCKET_FOR_TYPE.values()})
+        for bio_type, start, end, value in iter_bio_spans(item):
+            if bio_type not in ENTITY_TYPES:
+                continue
+            bucket = BUCKET_FOR_TYPE[bio_type]
+            if bucket == 'aliases' and value == herb_name:
+                continue
+            buckets[bucket][value].append({
+                'start': start,
+                'end': end,
+                'section': section,
+                'snippet': ''.join(chars[max(0, start - 8):min(len(chars), end + 8)]),
+                'source_file': GOLD_PATH.name,
+                'source_sha256': source_sha256,
+            })
 
-        current_type = None
-        start_idx = None
-
-        def finalize(end_idx):
-            nonlocal current_type, start_idx
-            if current_type is not None and start_idx is not None:
-                value = ''.join(chars[start_idx:end_idx]).strip()
-                if value:
-                    if current_type == 'HERB':
-                        if value != herb_name:
-                            keyed[herb_name]['aliases'].add(value)
-                    elif current_type in ENTITY_TYPES:
-                        bucket = {
-                            'PROPERTY': 'properties',
-                            'MERIDIAN': 'meridians',
-                            'INDICATION': 'indications',
-                            'FORMULA': 'formulas',
-                            'ORIGIN': 'origins',
-                            'PROCESSING': 'processings',
-                            'PART': 'parts',
-                            'HARVEST': 'harvests',
-                            'PERSON': 'persons',
-                            'BOOK': 'books',
-                        }.get(current_type)
-                        if bucket:
-                            getattr(keyed[herb_name], 'get', lambda *_args, **_kwargs: set())(bucket)
-                            keyed[herb_name][bucket].add(value)
-            current_type = None
-            start_idx = None
-
-        for idx, label in enumerate(labels):
-            if label.startswith('B-'):
-                finalize(idx)
-                current_type = label[2:]
-                start_idx = idx
-            elif label.startswith('I-'):
-                if current_type is None or current_type != label[2:]:
-                    finalize(idx)
-                    current_type = label[2:]
-                    start_idx = idx
-            elif label == 'O':
-                finalize(idx)
-
-        finalize(len(labels))
+    section_counts = {}
+    for buckets in keyed.values():
+        for bucket, values in buckets.items():
+            for value, evidence_list in values.items():
+                counts = Counter(ev['section'] for ev in evidence_list)
+                section_counts[(bucket, value)] = counts
+                reasons = []
+                if len(value) == 1:
+                    reasons.append('single_char')
+                if any(count > 1 for count in counts.values()):
+                    reasons.append('repeated_in_section')
+                for ev in evidence_list:
+                    ev['status'] = 'needs_review' if reasons else 'unreviewed'
+                    if reasons:
+                        ev['review_reason'] = ','.join(reasons)
 
     return keyed
 
@@ -133,7 +196,30 @@ def normalize_value_list(values):
     return normalized
 
 
-def merge_with_structured(structured, gold_map):
+def evidence_payload(evidence_map, herb_name):
+    """把证据列表挂到 gold_enrichment，并单列完整计数。"""
+    if not evidence_map:
+        return {}
+    buckets = evidence_map.get(herb_name, {})
+    evidence = {}
+    counts = {}
+    for bucket, values in buckets.items():
+        if not values:
+            continue
+        counts[bucket] = {value: len(items) for value, items in values.items()}
+        evidence[bucket] = {
+            value: items[:MAX_EVIDENCE_PER_VALUE] for value, items in values.items()
+        }
+    if not evidence:
+        return {}
+    return {
+        'evidence': evidence,
+        'evidence_count': counts,
+        'evidence_limit_per_value': MAX_EVIDENCE_PER_VALUE,
+    }
+
+
+def merge_with_structured(structured, gold_map, evidence_map=None):
     herb_lookup = {}
     for item in structured or []:
         if isinstance(item, dict):
@@ -162,7 +248,7 @@ def merge_with_structured(structured, gold_map):
         if not record.get('主治') and record.get('indications'):
             record['主治'] = '；'.join(record['indications'])
 
-        record['gold_enrichment'] = {
+        enrichment = {
             'source': 'corrected_bio.json',
             'used_as_gold_standard': True,
             'entity_counts': {
@@ -179,6 +265,8 @@ def merge_with_structured(structured, gold_map):
                 'books': len(record['books']),
             },
         }
+        enrichment.update(evidence_payload(evidence_map, herb_name))
+        record['gold_enrichment'] = enrichment
         merged.append(record)
 
     # 补充原始库中不存在但在 gold 中出现的药名
@@ -186,6 +274,24 @@ def merge_with_structured(structured, gold_map):
     for herb_name, gold in gold_map.items():
         if herb_name in existing_names:
             continue
+        enrichment = {
+            'source': 'corrected_bio.json',
+            'used_as_gold_standard': True,
+            'entity_counts': {k: len(v) for k, v in {
+                'aliases': gold.get('aliases', set()),
+                'properties': gold.get('properties', set()),
+                'meridians': gold.get('meridians', set()),
+                'indications': gold.get('indications', set()),
+                'formulas': gold.get('formulas', set()),
+                'origins': gold.get('origins', set()),
+                'processings': gold.get('processings', set()),
+                'parts': gold.get('parts', set()),
+                'harvests': gold.get('harvests', set()),
+                'persons': gold.get('persons', set()),
+                'books': gold.get('books', set()),
+            }.items()}
+        }
+        enrichment.update(evidence_payload(evidence_map, herb_name))
         record = {
             'name': herb_name,
             'category': '未知',
@@ -201,23 +307,7 @@ def merge_with_structured(structured, gold_map):
             'harvests': normalize_value_list(list(gold.get('harvests', set()))),
             'persons': normalize_value_list(list(gold.get('persons', set()))),
             'books': normalize_value_list(list(gold.get('books', set()))),
-            'gold_enrichment': {
-                'source': 'corrected_bio.json',
-                'used_as_gold_standard': True,
-                'entity_counts': {k: len(v) for k, v in {
-                    'aliases': gold.get('aliases', set()),
-                    'properties': gold.get('properties', set()),
-                    'meridians': gold.get('meridians', set()),
-                    'indications': gold.get('indications', set()),
-                    'formulas': gold.get('formulas', set()),
-                    'origins': gold.get('origins', set()),
-                    'processings': gold.get('processings', set()),
-                    'parts': gold.get('parts', set()),
-                    'harvests': gold.get('harvests', set()),
-                    'persons': gold.get('persons', set()),
-                    'books': gold.get('books', set()),
-                }.items()}
-            }
+            'gold_enrichment': enrichment,
         }
         if record['properties'] or record['indications'] or record['meridians']:
             merged.append(record)
@@ -262,8 +352,10 @@ def main():
     if not isinstance(gold_data, list):
         gold_data = []
 
+    source_sha256 = file_sha256(GOLD_PATH) if GOLD_PATH.exists() else ''
     gold_map = build_gold_entity_map(gold_data)
-    merged = merge_with_structured(structured, gold_map)
+    evidence_map = build_gold_evidence_map(gold_data, source_sha256)
+    merged = merge_with_structured(structured, gold_map, evidence_map)
     summary = build_report(merged)
 
     with OUT_PATH.open('w', encoding='utf-8') as f:
@@ -277,6 +369,9 @@ def main():
         f'- 属性值总数：{summary["total_property_values"]}',
         f'- 主治值总数：{summary["total_indication_values"]}',
         f'- 经脉值总数：{summary["total_meridian_values"]}',
+        f'- 金标准来源：{GOLD_PATH.name}',
+        f'- 金标准 SHA-256：{source_sha256}',
+        f'- 每个值保留的证据条数上限：{MAX_EVIDENCE_PER_VALUE}',
         '',
         '## 示例',
         '',
@@ -299,6 +394,7 @@ def main():
         'property_values': summary['total_property_values'],
         'indication_values': summary['total_indication_values'],
         'meridian_values': summary['total_meridian_values'],
+        'gold_sha256': source_sha256,
     }, ensure_ascii=False, indent=2))
 
 

@@ -41,6 +41,7 @@ import json
 import os
 import re
 import sys
+import hashlib
 import argparse
 from collections import defaultdict, Counter
 
@@ -106,18 +107,59 @@ RELATION_ENDPOINTS = {
 }
 
 
+def file_sha256(path, chunk_size=1 << 20):
+    """计算源文件 SHA-256，用于绑定证据版本。"""
+    digest = hashlib.sha256()
+    with open(path, 'rb') as fh:
+        for chunk in iter(lambda: fh.read(chunk_size), b''):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def make_evidence(chars, section, start, end, source_file, source_sha256):
+    """把 BIO 跨度打包成可回查的证据记录。"""
+    return {
+        'start': start,
+        'end': end,
+        'section': section or '',
+        'snippet': ''.join(chars[max(0, start - 8):min(len(chars), end + 8)]),
+        'source_file': source_file,
+        'source_sha256': source_sha256,
+    }
+
+
+def review_reasons(evidence_list, value=None):
+    """标注质量启发式：单字实体、同栏目内重复触发。只标记，不静默丢弃。"""
+    reasons = []
+    if not evidence_list:
+        return reasons
+    first = evidence_list[0]
+    is_single = (len(value) == 1) if value is not None else (first.get('end', 0) - first.get('start', 0) == 1)
+    if is_single:
+        reasons.append('single_char')
+    per_section = Counter(ev.get('section', '') for ev in evidence_list)
+    if any(count > 1 for count in per_section.values()):
+        reasons.append('repeated_in_section')
+    return reasons
+
+
 class KnowledgeGraphBuilder:
     """知识图谱构建器"""
 
-    def __init__(self, dry_run=False, dump_path=None, password=None):
+    def __init__(self, dry_run=False, dump_path=None, password=None, quality_policy='mark'):
         self.dry_run = dry_run
         self.dump_path = dump_path
         self.driver = None
         self._password = password or NEO4J_PASSWORD
+        self.quality_policy = quality_policy
+        self.annotation_source = ''
+        self.annotation_sha256 = ''
+        self.quality_flags = Counter()
 
         # 图谱数据容器
         self.herbs = {}           # {name: {category, section, text}}
         self.entities = defaultdict(lambda: defaultdict(Counter))  # {herb_name: {type: {value: count}}}
+        self.evidence = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))  # {herb: {type: {value: [evidence]}}}
         self.relations = []       # [(from, rel, to, props)]
         self.nodes = {}           # {label: {name: properties}}
 
@@ -184,7 +226,11 @@ class KnowledgeGraphBuilder:
 
     def load_annotations(self, json_path):
         """加载标注数据 (预标注、Label Studio 导出、或修正后的 BIO 金标准)"""
-        print(f"\n️  加载标注数据: {os.path.basename(json_path)}")
+        source_name = os.path.basename(json_path)
+        source_sha256 = file_sha256(json_path)
+        self.annotation_source = source_name
+        self.annotation_sha256 = source_sha256
+        print(f"\n️  加载标注数据: {source_name} (sha256={source_sha256[:12]}…)")
         with open(json_path, 'r', encoding='utf-8') as f:
             data = json.load(f)
 
@@ -233,11 +279,14 @@ class KnowledgeGraphBuilder:
                     if current_type is not None and current_start is not None:
                         value = ''.join(chars[current_start:end_idx]).strip()
                         if value:
-                            if current_type == 'HERB':
-                                if value != drug_name:
-                                    self.entities[drug_name]['ALIAS'][value] += 1
-                            else:
-                                self.entities[drug_name][current_type][value] += 1
+                            etype = 'ALIAS' if current_type == 'HERB' else current_type
+                            if not (etype == 'ALIAS' and value == drug_name):
+                                evidence = make_evidence(
+                                    chars, meta.get('section', ''), current_start, end_idx,
+                                    source_name, source_sha256,
+                                )
+                                self.evidence[drug_name][etype][value].append(evidence)
+                                self.entities[drug_name][etype][value] += 1
                     current_type = None
                     current_start = None
                     value_chars = []
@@ -275,6 +324,9 @@ class KnowledgeGraphBuilder:
             if not results:
                 continue
 
+            data_obj = item.get('data', {})
+            data_text = data_obj.get('text', '') if isinstance(data_obj, dict) else ''
+            chars = list(data_text)
             for r in results:
                 val = r.get('value', {})
                 labels = val.get('labels', [])
@@ -285,12 +337,22 @@ class KnowledgeGraphBuilder:
                 if not value:
                     continue
 
-                # HERB 类型特殊处理：建立别名关系
-                if etype == 'HERB':
-                    if value != drug_name:
-                        self.entities[drug_name]['ALIAS'][value] += 1
+                etype = 'ALIAS' if etype == 'HERB' else etype
+                if etype == 'ALIAS' and value == drug_name:
+                    continue
+                start = int(val.get('start', 0) or 0)
+                end = int(val.get('end', 0) or 0)
+                if chars and end > start:
+                    evidence = make_evidence(chars, meta.get('section', ''), start, end,
+                                             source_name, source_sha256)
                 else:
-                    self.entities[drug_name][etype][value] += 1
+                    evidence = {
+                        'start': start, 'end': end, 'section': meta.get('section', ''),
+                        'snippet': value, 'source_file': source_name,
+                        'source_sha256': source_sha256,
+                    }
+                self.evidence[drug_name][etype][value].append(evidence)
+                self.entities[drug_name][etype][value] += 1
 
             loaded += 1
 
@@ -452,6 +514,8 @@ class KnowledgeGraphBuilder:
             self._add_node('Herb', herb_name, {
                 'category': category,
                 'sections': '、'.join(herb_info['sections'].keys()),
+                'annotation_source': self.annotation_source,
+                'annotation_sha256': self.annotation_sha256,
             })
             self.stats['herb_nodes'] += 1
 
@@ -478,11 +542,43 @@ class KnowledgeGraphBuilder:
                     if not value or len(value) < 1:
                         continue
 
+                    evidences = self.evidence[herb_name][etype][value]
+                    reasons = review_reasons(evidences, value)
+                    if self.quality_policy == 'drop' and 'single_char' in reasons:
+                        self.quality_flags['dropped_single_char'] += 1
+                        continue
+                    status = 'needs_review' if reasons else 'unreviewed'
+                    primary = evidences[0] if evidences else {}
+                    node_props = {
+                        'frequency': count,
+                        'evidence_source': self.annotation_source,
+                        'evidence_sha256': self.annotation_sha256,
+                        'evidence_count': len(evidences),
+                        'status': status,
+                    }
+                    rel_props = {
+                        'evidence_id': f"{herb_name}|{etype}|{value}|{primary.get('start', 0)}",
+                        'start': primary.get('start', 0),
+                        'end': primary.get('end', 0),
+                        'section': primary.get('section', ''),
+                        'snippet': primary.get('snippet', ''),
+                        'source_file': primary.get('source_file', self.annotation_source),
+                        'source_sha256': primary.get('source_sha256', self.annotation_sha256),
+                        'status': status,
+                        'evidence_count': len(evidences),
+                        'evidence_json': json.dumps(evidences, ensure_ascii=False),
+                    }
+                    if reasons:
+                        reason_text = ','.join(reasons)
+                        node_props['review_reason'] = reason_text
+                        rel_props['review_reason'] = reason_text
+                        self.quality_flags.update(reasons)
+
                     # 创建实体节点
-                    self._add_node(node_label, value, {'frequency': count})
+                    self._add_node(node_label, value, node_props)
 
                     # 所有药物实体关系统一从 Herb 指向实体节点。
-                    self._add_relation(herb_name, rel_name, value, {})
+                    self._add_relation(herb_name, rel_name, value, rel_props)
 
                     self.stats['entity_nodes'][node_label] += 1
                     self.stats['relations'][rel_name] += 1
@@ -498,6 +594,9 @@ class KnowledgeGraphBuilder:
             print(f"     {label}: {count}")
         print(f"     总节点:     {self.stats['herb_nodes'] + sum(self.stats['entity_nodes'].values())}")
         print(f"     总关系:     {sum(self.stats['relations'].values())}")
+        if self.quality_flags:
+            flags = '、'.join(f"{k}={v}" for k, v in sorted(self.quality_flags.items()))
+            print(f"     质量标记:   {flags} (策略={self.quality_policy})")
 
     def _add_node(self, label, name, props):
         """添加节点（去重）"""
@@ -875,6 +974,8 @@ def main():
                         help='结构化数据路径 (默认: 本草纲目.json)')
     parser.add_argument('--password', type=str, default=None,
                         help=f'Neo4j 密码 (默认: {NEO4J_PASSWORD})')
+    parser.add_argument('--quality-policy', choices=('mark', 'drop'), default='mark',
+                        help='可疑跨度处理策略: mark=保留并标 needs_review (默认), drop=丢弃单字实体')
     args = parser.parse_args()
 
     password = args.password or NEO4J_PASSWORD
@@ -900,7 +1001,8 @@ def main():
         print(f"   导出模式 — 输出: {args.dump}")
 
     try:
-        builder = KnowledgeGraphBuilder(dry_run=args.dry_run, dump_path=args.dump, password=password)
+        builder = KnowledgeGraphBuilder(dry_run=args.dry_run, dump_path=args.dump,
+                                        password=password, quality_policy=args.quality_policy)
 
         # Step 1: 加载结构化数据
         builder.load_structured_data(struct_path)
